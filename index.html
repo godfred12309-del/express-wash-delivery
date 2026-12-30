@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b3b66">
+  <title>Express Wash & Delivery | Laundry Pickup in Dunkwa-on-Offin</title>
+  <meta name="description" content="Book convenient laundry pickup and delivery in Dunkwa-on-Offin. Pay on delivery.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Express Wash and Delivery home">
+      <span class="brand-mark">EW</span>
+      <span><strong>Express Wash</strong><small>& Delivery</small></span>
+    </a>
+    <a class="header-call" href="https://wa.me/233598134056" target="_blank" rel="noopener">WhatsApp us</a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">LAUNDRY PICKUP & DELIVERY · DUNKWA-ON-OFFIN</p>
+        <h1>Fresh clothes.<br><span>More time for you.</span></h1>
+        <p class="hero-copy">We collect your laundry, take care of the washing, and deliver it back to your door. Simple, convenient and reliable.</p>
+        <a class="button button-light" href="#booking">Book a pickup <span aria-hidden="true">→</span></a>
+        <p class="pay-note">Pay on delivery · Serving Dunkwa-on-Offin</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="bubble bubble-one"></div><div class="bubble bubble-two"></div>
+        <div class="laundry-card">
+          <div class="shirt">✦</div>
+          <div class="folded">
+            <span></span><span></span><span></span>
+          </div>
+          <p>Clean. Folded. Delivered.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="steps section-wrap">
+      <div class="section-heading">
+        <p class="eyebrow">HOW IT WORKS</p>
+        <h2>Laundry made easy</h2>
+      </div>
+      <div class="step-grid">
+        <article class="step"><span>01</span><h3>Book a pickup</h3><p>Tell us what you need washed and where to collect it.</p></article>
+        <article class="step"><span>02</span><h3>We collect</h3><p>We contact you to confirm the pickup details.</p></article>
+        <article class="step"><span>03</span><h3>We wash & deliver</h3><p>Your laundry is cleaned and returned to you. Pay on delivery.</p></article>
+      </div>
+    </section>
+
+    <section class="booking-section" id="booking">
+      <div class="booking-intro">
+        <p class="eyebrow">BOOK ONLINE</p>
+        <h2>Schedule your laundry pickup</h2>
+        <p>Fill in the form below. We’ll contact you to confirm your pickup time and any details.</p>
+        <div class="trust-note"><span>✓</span><div><strong>No online payment required</strong><small>Pay when your laundry is delivered.</small></div></div>
+        <div class="trust-note"><span>⌖</span><div><strong>Local service</strong><small>Currently serving Dunkwa-on-Offin.</small></div></div>
+      </div>
+
+      <form class="booking-form" name="laundry-booking" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/success.html">
+        <input type="hidden" name="form-name" value="laundry-booking">
+        <p class="hidden"><label>Do not fill this out: <input name="bot-field"></label></p>
+        <h3>Your pickup details</h3>
+        <div class="field-row">
+          <label>Full name<input name="full-name" type="text" placeholder="Your name" autocomplete="name" required></label>
+          <label>Phone number<input name="phone" type="tel" placeholder="e.g. 059 000 0000" autocomplete="tel" required></label>
+        </div>
+        <label>Pickup address / area<input name="address" type="text" placeholder="House number, landmark or area in Dunkwa" required></label>
+        <div class="field-row">
+          <label>Pickup date<input name="pickup-date" type="date" id="pickup-date" required></label>
+          <label>Preferred time
+            <select name="pickup-time" required>
+              <option value="">Choose a time</option>
+              <option>Morning (8am–12pm)</option>
+              <option>Afternoon (12pm–4pm)</option>
+              <option>Evening (4pm–6pm)</option>
+            </select>
+          </label>
+        </div>
+        <label>What do you need washed?
+          <select name="laundry-type" required>
+            <option value="">Select laundry type</option>
+            <option>Everyday clothes</option>
+            <option>Beddings and towels</option>
+            <option>Office / formal wear</option>
+            <option>Mixed laundry</option>
+            <option>Other</option>
+          </select>
+        </label>
+        <label>Extra instructions <span class="optional">(optional)</span><textarea name="instructions" rows="3" placeholder="Quantity, special care instructions, or anything we should know"></textarea></label>
+        <div class="location-box">
+          <div><strong>Share your GPS location</strong><small>Allow location access so we can find your pickup point more easily. You can still submit without it.</small></div>
+          <button class="button button-outline" type="button" id="location-button">Share location</button>
+          <input type="hidden" name="gps-location" id="gps-location">
+          <p id="location-status" class="location-status" aria-live="polite">Location not shared yet.</p>
+        </div>
+        <div class="payment-line"><span>Payment method</span><strong>Pay on delivery</strong></div>
+        <button class="button button-primary submit-button" type="submit">Send pickup request <span aria-hidden="true">→</span></button>
+        <p class="form-footnote">Submitting a request does not confirm a pickup until our team contacts you.</p>
+      </form>
+    </section>
+
+    <section class="contact-strip">
+      <div><p class="eyebrow">NEED HELP?</p><h2>Let’s get your laundry sorted.</h2></div>
+      <a class="button button-light" href="https://wa.me/233598134056" target="_blank" rel="noopener">Chat with us on WhatsApp</a>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">EW</span><span><strong>Express Wash</strong><small>& Delivery</small></span></a><p>We Wash. We Deliver. You Relax.</p><small>Serving Dunkwa-on-Offin, Ghana · © <span id="year"></span> Express Wash & Delivery</small></footer>
+  <script src="script.js"></script>
+</body>
+</html>
