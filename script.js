@@ -29,3 +29,15 @@ locationButton.addEventListener("click", () => {
     { enableHighAccuracy: true, timeout: 12000 }
   );
 });
+function generateBookingCode() {
+  const date = new Date();
+  const datePart = date.toISOString()
+    .slice(0, 10)
+    .replace(/-/g, "");
+
+  const uniquePart = crypto.randomUUID()
+    .split("-")[0]
+    .toUpperCase();
+
+  return `EWD-${datePart}-${uniquePart}`;
+}
