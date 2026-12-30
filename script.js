@@ -41,3 +41,14 @@ function generateBookingCode() {
 
   return `EWD-${datePart}-${uniquePart}`;
 }
+const bookingForm = document.querySelector('form[name="laundry-booking"]');
+
+if (bookingForm) {
+  bookingForm.addEventListener("submit", function () {
+    const bookingCode = generateBookingCode();
+
+    document.getElementById("booking-code").value = bookingCode;
+
+    sessionStorage.setItem("lastBookingCode", bookingCode);
+  });
+}
